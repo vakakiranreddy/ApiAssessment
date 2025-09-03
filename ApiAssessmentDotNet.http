@@ -1,0 +1,6 @@
+@ApiAssessmentDotNet_HostAddress = http://localhost:5192
+
+GET {{ApiAssessmentDotNet_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
